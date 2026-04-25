@@ -1,0 +1,8 @@
+# Vagrant
+.vagrant/
+
+# Mac
+.DS_Store
+
+# Ignore everything outside this folder
+../
